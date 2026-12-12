@@ -1,0 +1,22 @@
+settings:
+  drop-interval-ticks: 2
+  drop-upward-power: 0.45
+  drop-spread: 0.25
+
+messages:
+  no-permission: "&cНедостаточно прав для команды!"
+  usage: "&cИспользуйте: /harmony shame <ban|kick> <ник> | /harmony reload"
+  player-not-found: "&cИгрок не в сети!"
+  already-in-shame: "&cИгрок уже в процессе наказания!"
+  reloaded: "&aКонфиг HarmonyShame обновлен!"
+  ban-broadcast: "&6[Shame] &c%player% получил бан за читы! &7Купить разбан можно в тг у владельца: &b@MorbidMindStudio"
+  kick-broadcast: "&6[Shame] &c%player% был кикнут за читы!"
+  quit-broadcast: "&6[Shame] &c%player% вышел во время проверки и получил бан! &7Купить разбан: &b@MorbidMindStudio"
+
+commands:
+  shame-ban:
+    - "ban %player% 50d Обнаружено стороннее ПО. Купить разбан можно в тг у владельца: &b@MorbidMindStudio"
+  shame-kick:
+    - "kick %player% Использование стороннего ПО"
+  player-quit:
+    - "ban %player% 50d Покинул игру во время наказания. Купить разбан можно в тг у владельца: &b@MorbidMindStudio"
