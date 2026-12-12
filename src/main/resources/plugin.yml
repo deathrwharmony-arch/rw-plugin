@@ -1,0 +1,9 @@
+name: HarmonyShame
+version: 1.0
+main: ru.harmony.shame.HarmonyShame
+api-version: '1.21'
+commands:
+  harmony:
+    description: Главная команда наказаний
+    usage: /harmony shame <ban|kick> <игрок>
+    permission: harmony.shame
